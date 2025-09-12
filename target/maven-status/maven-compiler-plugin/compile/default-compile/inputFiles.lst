@@ -1,3 +1,6 @@
 /home/Coder/NetBeansProjects/Riwicodeup/src/main/java/com/mycompany/riwicodeup/Riwicodeup.java
 /home/Coder/NetBeansProjects/Riwicodeup/src/main/java/com/mycompany/riwicodeup/domain/Estudiante.java
-/home/Coder/NetBeansProjects/Riwicodeup/src/main/java/com/mycompany/riwicodeup/ui/NewJFrameRiwicodeup.java
+/home/Coder/NetBeansProjects/Riwicodeup/src/main/java/com/mycompany/riwicodeup/domain/Nota.java
+/home/Coder/NetBeansProjects/Riwicodeup/src/main/java/com/mycompany/riwicodeup/service/CalculoService.java
+/home/Coder/NetBeansProjects/Riwicodeup/src/main/java/com/mycompany/riwicodeup/service/RegistroEstudiantesService.java
+/home/Coder/NetBeansProjects/Riwicodeup/src/main/java/com/mycompany/riwicodeup/ui/RegistroEstudianteFrame.java

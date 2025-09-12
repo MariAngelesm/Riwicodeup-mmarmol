@@ -4,24 +4,60 @@
  */
 package com.mycompany.riwicodeup.domain;
 
+import java.util.List;
+
+
 /**
  *
  * @author Coder
  */
 public class Estudiante {
-
+    private  String id;
     private String nombre;
     private int edad;
-    private double nota1, nota2, nota3;
+    private List<Nota> notas;
 
-    public Estudiante(String nombre, int edad, double nota1, double nota2, double nota3) {
+    public Estudiante(String id, String nombre, int edad, List<Nota> notas) {
+        this.id = id;
         this.nombre = nombre;
         this.edad = edad;
-        this.nota1 = nota1;
-        this.nota2 = nota2;
-        this.nota3 = nota3;
+        this.notas = notas;
     }
 
+    public String getId() {
+        return id;
+    }
+
+    public void setId(String id) {
+        this.id = id;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public int getEdad() {
+        return edad;
+    }
+
+    public void setEdad(int edad) {
+        this.edad = edad;
+    }
+
+    public List<Nota> getNotas() {
+        return notas;
+    }
+
+    public void setNotas(List<Nota> notas) {
+        this.notas = notas;
+    }
+
+    
+/*
     // Calcula el promedio de las tres notas
     public double calcularPromedio() {
         return (nota1 + nota2 + nota3) / 3.0;
@@ -37,4 +73,5 @@ public class Estudiante {
     public boolean estaAprobado() {
         return calcularPromedio() >= 3.0;
     }
+*/
 }
